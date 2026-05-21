@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(New-Item -ItemType Directory -Force \"C:\\\\Users\\\\OTHMANE\\\\AndroidStudioProjects\\\\NavigationDrawerDemo\\\\app\\\\src\\\\main\\\\res\\\\layout\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"C:\\\\Users\\\\OTHMANE\\\\AndroidStudioProjects\\\\NavigationDrawerDemo\\\\app\\\\src\\\\main\\\\res\\\\menu\")"
+    ]
+  }
+}

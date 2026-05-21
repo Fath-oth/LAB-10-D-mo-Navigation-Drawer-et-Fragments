@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_blank_fragment"
+            android:title="Blank Fragment" />
+        <item
+            android:id="@+id/nav_blank_fragment2"
+            android:title="Blank Fragment 2" />
+        <item
+            android:id="@+id/nav_fragment_list"
+            android:title="List Fragment" />
+    </group>
+</menu>
